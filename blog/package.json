@@ -16,7 +16,7 @@
     "previews": "npm run preview:sunroom && npm run preview:press"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
     "luxon": "^3.5.0",
     "markdown-it": "^14.1.0",
